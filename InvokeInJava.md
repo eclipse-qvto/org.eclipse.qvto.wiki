@@ -1,3 +1,5 @@
+> Page migrated from the [Eclipse Wiki](https://wiki.eclipse.org/QVTOML/Examples/InvokeInJava). Original text retained where possible.
+
 An example of launching QVT Operational transformations programatically in Java.
 See the `org.eclipse.m2m.qvt.oml.TransformationExecutor` class for details.
 
